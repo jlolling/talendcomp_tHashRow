@@ -1,6 +1,9 @@
 # Talend component tHashRow
 This component creates a hash value. All configured input columns will be cleansed according to the given rules and concateneded in the order of the schema with the given delimiter. The resulting string is used to calculate the hash value. 
 
+## Compatibility
+The component works with Talend Studio and with [Talaxie](https://talaxie.github.io/) ([talaxie.deilink.fr](https://talaxie.deilink.fr)), the open source alternative to Talend Studio.
+
 # Basic Settings
 
 ## Basic configuration 
